@@ -2,10 +2,7 @@
 Full Stack Developer  | BCA Final Year | Personal Resume 
 # Rupali Rawat — Resume
 
-Full Stack Developer (MERN Stack) | Software Engineering Aspirant
-
-📄 [Download Resume (PDF)](./Rupali_Rawat_Resume.pdf)
-📄 [Download Resume (DOCX)](./Rupali_Rawat_Resume.docx)
+Full Stack Developer (MERN Stack) | Software Engineering 
 
 ## About Me
 Final-year BCA student at YBN University, specializing in Full Stack Web Development (MERN Stack). Experienced in building responsive, scalable web applications end-to-end, with working knowledge of RESTful APIs, relational databases, and DevOps fundamentals. Actively exploring AI tools to boost productivity and content creation.
